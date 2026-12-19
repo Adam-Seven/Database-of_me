@@ -22,7 +22,7 @@ I'm an IT Student studying in NU and very interested in Cybersecurity and Networ
 [Midterm Lab Task #2](https://github.com/Adam-Seven/Database-of_me/blob/main/lab%20task%201/Laboratory%20task%20%202.pdf) - 3D Array
 
 
-[Midterm Lab Task #3]
+[Midterm Lab Task #3](https://github.com/Adam-Seven/Database-of_me/blob/0d4098bd9f88be6073a812e16a708a3efa13b865/lab%20task%201/Lab%20task%203%20.docx)
 
 
 
